@@ -1,0 +1,7 @@
+# Follow-up test, 16 December 2026
+
+The contrast arose after inspecting both NHIS years and both 2023–24 BRFSS tables. They are discovery and descriptive corroboration only. Before acquiring or seeing the 2025 BRFSS responses, designate that wave as a temporal holdout. This is an internal note, not a public registration. It does not establish independence of repeated survey designs.
+
+Use the annual combined-file Social Determinants jurisdictions listed by CDC. Require codes 1–5 on both questions. Compare adult-weighted P(lonely always or usually | support rarely) minus P(lonely always or usually | support never) in points. A two-sided 95% design-based interval entirely above zero in 2025 supports the direction. Report the result regardless. Aggregate linearized PSU totals within jurisdiction and stratum, treating singleton strata conservatively via the grand mean. Report jurisdiction directions and a leave-one-out range. No inference to the whole US from BRFSS.
+
+Diagnostic checks, exploratory throughout: broaden loneliness to at least sometimes, narrow it to always, compare severe mental distress where available, inspect raw cells and the proportion answering never to both. Test whether conditional distributions cross rather than assume a linear trend. Check demographic composition by adjustment, keeping answer categories separate. Do not infer effects of inconsistent care, true need, preferred solitude, or response artifacts from these surveys.

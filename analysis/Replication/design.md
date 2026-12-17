@@ -1,0 +1,8 @@
+# Local analysis record
+16 December 2026. Exploratory, after examining official tables and selected cells. No public registration.
+
+Question. Do respondents who give no need as a reason for not receiving support report less loneliness than other nonrecipients? US data cannot identify this reason. Japan measures it only among people not receiving a specified kind of help. Never use one survey to impute the other.
+
+Main analysis. Use 2022–25 separately for people reporting everyday worries who currently receive no public agency or private organizational support for those worries, excluding directly purchased help. Estimate often or always lonely in people checking no need and people not checking it. Use a disjoint comparison by subtraction within each published outcome row. Keep missing reasons in the nonselection denominator and then remove them. Compare the full distribution and high UCLA band, check age composition with common annual age weights, assess sensitivity to missing outcomes and multiple responses. Give recipients for descriptive context. Explicitly reporting need but being able to bear it is a separate, potentially overlapping selection. Treat 2021 separately because the question was asked without the worries filter.
+
+No claim of nationally representative variance from aggregate releases. Show annual counts, descriptive rates, sensitivity to missingness, and illustrative simple sampling intervals clearly labeled as such. Do not pool persons or recover identities. The main US test remains on the original scale. A reversal or small gap in Japan would weaken a general claim that reports of no need distinguish nonrecipients.

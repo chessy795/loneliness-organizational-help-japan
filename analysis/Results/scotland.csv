@@ -1,0 +1,5 @@
+answer,lonely,denominator,count_source,percent
+no need,40,65,reported,61.53846153846154
+needed any,461,965,reported,47.7720207253886
+insufficient,78,102,inferred,76.47058823529412
+enough,383,863,inferred,44.3800695249131
